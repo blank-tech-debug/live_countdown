@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Now Playing: For My Lady 🎵</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Clean aesthetic typography -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--For the Audio-->
+    <audio id="mySong" src="blue.mp3"></audio>
+    <!-- Soft Vinyl Grooves Background -->
+    <div class="audio-background-waves" id="waves-container"></div>
+
+    <div class="player-container">
+        
+        <!-- Live Countdown Deck -->    
+        <div class="countdown-deck">
+            <span class="deck-badge">LIVE COUNTDOWN</span>
+            <div id="deck-clock">00:00:00:00</div>
+        </div>
+
+        <!-- The Vinyl Deck Component -->
+        <div class="vinyl-deck">
+            <div class="vinyl-disc" id="vinyl-record">
+                <div class="vinyl-center-label">
+                    <span class="heart-center">❤️</span>
+                </div>
+            </div>
+            <div class="track-meta">
+                <h2 id="track-title">TRACK 1: "Three Days Away"</h2>
+                <p id="track-artist">Artist: Me & You // June 6th</p>
+            </div>
+        </div>
+
+        <!-- STAGE 1: Play Control Prompt -->
+        <div class="playback-console" id="panel-start">
+            <button class="audio-control-btn" onclick="startAudioTrack()">
+                <span class="play-icon">▶</span> Click to Play the Track🎧
+            </button>
+        </div>
+
+        <!-- STAGE 2: Lyric Screen & Visualizer -->
+        <div class="playback-console hidden" id="panel-playing">
+            <!-- Simulated Lyric Subtitles Box -->
+            <div class="lyrics-view" id="lyrics-stream">
+                Music Currently Loading...
+            </div>
+            
+            <!-- Neon Pink Simulated Audio Wave Visualizer Bars -->
+            <div class="visualizer-bars">
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+
+        <!-- STAGE 3: The Main Question Drop -->
+        <div class="playback-console hidden" id="panel-proposal">
+            <p class="lyrics-accent-line">// THE CHORUS DROPPED //</p>
+            <h3 class="proposal-lyrics">Pwede po ba kita maaya sa June 9th and make it a perfect track with me?</h3>
+            
+            <div class="audio-controls-row" id="interactive-tray">
+                <button id="yes-btn" class="mix-btn yes-mix" onclick="confirmBooking()">Gusto 🌸</button>
+                <button id="no-btn" class="mix-btn no-mix" onmouseover="spinAwayNo()">Ayaw</button>
+            </div>
+        </div>
+
+        <!-- STAGE 4: Final Success Screen -->
+        <div class="playback-console hidden" id="panel-success">
+            <div class="success-wave-icon">🎉📻✨</div>
+            <h2 class="success-headline">This Track has been Saved to Playlist!</h2>
+            <p class="success-body">
+                Our date sa June 9th, confirmed na po yan ah, wala na pong balikan. Sure na sure na po yan. 
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
